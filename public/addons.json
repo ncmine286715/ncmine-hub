@@ -1,5 +1,33 @@
 [
  {
+  "id": "elemental-surge",
+  "title": "Elemental Surge — by @ncmine",
+  "category": "Texturas",
+  "version": "4.0.0",
+  "rating": 5,
+  "downloads": 0,
+  "date": "2026-12-06",
+  "image": "/elemental-surge.webp",
+  "tags": [
+   "texturas",
+   "aura",
+   "poder",
+   "braço",
+   "espada",
+   "fogo",
+   "gelo",
+   "almas",
+   "redstone",
+   "justanimation",
+   "ncmine"
+  ],
+  "short": "Aura de poder no braço inteiro — fogo, gelo, almas, redstone ou energia — que sobe girando pela sua espada.",
+  "description": "O Elemental Surge é um pacote de recursos do @ncmine que coloca uma aura de poder no braço inteiro do seu personagem, com contorno brilhante circulando o braço e chamas que balançam como se reagissem ao vento. São cinco elementos: Fogo, Gelo, Almas (com as almas da areia das almas subindo), Redstone e Energia, essa última com oito cores ou arco-íris.\n\nCom a opção Poder Contagioso ligada, o elemento sobe da mão para a espada e fica girando em espiral em volta da lâmina, em qualquer espada do jogo, inclusive com as ferramentas 3D. Com a opção desligada, o poder fica só na mão e no braço. Tudo é configurável nas Configurações do Pacote: elemento, cor, contorno, braços, primeira pessoa e partículas.\n\nImportante: o pacote foi feito para funcionar junto do JustAnimation+ (by JustPals) e do ViewModel JustAnimation+. Instale o JustAnimation+ e coloque o Elemental Surge ACIMA dele na lista de pacotes de recursos. Todos os créditos das animações vão para o JustPals (discord.gg/b3S2QZ7D5Q).\n\nComo é só pacote de recursos, as conquistas do mundo continuam ativas. Funciona no Android, iOS e Windows.",
+  "downloadUrl": "https://1024terabox.com/s/1mKGoNxufXZPIVocVLsC_Bw",
+  "author": "@ncmine",
+  "youtubeId": ""
+ },
+ {
   "id": "minecraft-bedrock-1-16-101",
   "title": "Minecraft Bedrock 1.16.101",
   "category": "Versões",
