@@ -80,9 +80,9 @@ function Index() {
   }, []);
 
   const { featured, rest } = useMemo(() => {
-    // Featured = addon mais baixado (prova social real)
+    // Elemental Surge fica em primeiro lugar no catálogo.
     const sorted = [...RAW_ADDONS].sort((a, b) => (b.downloads || 0) - (a.downloads || 0));
-    const first = sorted[0];
+    const first = RAW_ADDONS.find((a) => a.id === "elemental-surge") ?? sorted[0];
     const others = RAW_ADDONS.filter((a) => a.id !== first.id);
     return { featured: first, rest: shuffleSeeded(others) };
   }, []);
